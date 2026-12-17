@@ -1,0 +1,98 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.dbmdl
+*.dbproj.schemaview
+*.pfx
+*.publishsettings
+orleans.codegen.cs
+
+# Visual Studio cache
+.vsconfig
+.vscode/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Tauri
+src-tauri/target/
+src-tauri/WixTools/
+src-tauri/*.log
+src-tauri/tests/*.wasm
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+.conda/
+*.egg-info/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+*.manifest
+*.spec
+
+# Redis
+dump.rdb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OneDrive (sync artifacts)
+~$*
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.test
+
+# Test results
+TestResults/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Migration scratch files (keep migrations, ignore build artifacts)
+*.sqlproj

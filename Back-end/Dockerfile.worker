@@ -1,0 +1,10 @@
+﻿FROM python:3.11-slim-bookworm
+WORKDIR /service
+ENV PYTHONUNBUFFERED=1 HF_HOME=/models/hf HF_HUB_DISABLE_TELEMETRY=1 PYANNOTE_METRICS_ENABLED=0
+RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg libgomp1 && rm -rf /var/lib/apt/lists/*
+COPY pyproject.toml requirements-worker.txt ./
+RUN python -c "import tomllib; print(*tomllib.load(open('pyproject.toml','rb'))['project']['dependencies'],sep='\\n')" > api.txt && pip install --no-cache-dir -r api.txt
+RUN pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-worker.txt
+RUN useradd -m worker && mkdir /models && chown worker /models
+COPY app app
+USER worker

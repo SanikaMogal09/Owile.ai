@@ -1,0 +1,315 @@
+[00:01] This is the main PC of the PC.
+[00:06] The PC is connected to the main software.
+[00:12] We will open the PC and see the software.
+[00:21] Both are interconnected.
+[00:23] The PC will start the software and the PC will also start the PC
+[00:35] This is the software.
+[00:48] When we enter this in the patient, we can see the first name, middle name, last name, age, years, mobile number, and mail id.
+[01:00] This is last month period date.
+[01:02] If the patient is pregnant, this is the last month date.
+[01:06] If the child is pregnant and has a child, this will be the last year period date of the child.
+[01:12] We do not use the last month period date.
+[01:14] If the patient is pregnant, we use the period date for the last months.
+[01:18] Last month period.
+[01:20] Period date.
+[01:22] We decide on that basis how many months they want.
+[01:26] So, if the patient wants to go to the hospital, they will not use X-ray?
+[01:29] No, not for X-rays, but for sonography.
+[01:33] For pregnancy, CT scan and X-Ray are not allowed.
+[01:36] We do it.
+[01:38] This is the entry of the sonography.
+[01:40] The entry of sonography is the same as the entry for CT scan.
+[01:42] We do not do CT scan for pregnancy patients.
+[01:46] We put a note here.
+[01:48] Yes, this is the address of the patient.
+[01:52] The history of the patients is written in a piece of paper.
+[01:56] It is written on the paper.
+[01:58] This is a doctor's name.
+[02:00] This is an OIA.
+[02:04] Now, we have CT scan, which shows the condition of the person, chest, face, abdomen, pelvis, etc.
+[02:14] Now, OBS, which is the sonography of pregnancy, is also shown.
+[02:22] All these are tests for pregnancy.
+[02:27] Then we added the image of the sonography, which is the image that is used for the sonographs of male and female.
+[02:36] After adding all these images, we created the entry.
+[02:40] We connected all the images to the PC via LAN.
+[02:44] PC means our sonography machine, CT scan machine, X-ray machine, etc.
+[02:49] After entering the X-ray, the software is connected to the PC and the dog is visible on the PC.
+[03:03] I will enter X-ray on my PC and click on it.
+[03:14] Then I will proceed with the next X-Ray procedure.
+[03:19] This is Sonography.
+[03:21] The sonography machine will show the patient's name on the machine.
+[03:27] Then the patient will click on the name and start the procedure.
+[03:33] That's all.
+[03:35] Yes, that's all, the rest are the details.
+[03:39] Now, normally, this is the patient of anomaly.
+[03:49] If we look at the details, we can see the details of the piece by clicking on it.
+[03:55] Name, Husband, Total. These are the details.
+[03:58] The entry we entered, we see the full details.
+[04:02] We see the address, the name of the husband, the father, the number, where he is, the address.
+[04:09] And the reports that are there.
+[04:11] The reports that Sir reports, the main line of the reports, we have seen here.
+[04:16] The cost of this is 20 single line.
+[04:20] Last month period dates.
+[04:23] This patient is in 5th month.
+[04:26] In 5th months, 20 weeks.
+[04:29] When we add this, automatically it generates.
+[04:33] 20 weeks, 5 days.
+[04:35] Now this is home.
+[04:37] This is the account.
+[04:39] The account reports daily, the cash, invoice.
+[04:42] We can add the expense on the top of the page.
+[04:50] Then we can add our amount and add the expenses.
+[04:54] Then we will be able to see the expenses in future.
+[04:59] Sometimes we need something like paper, pencil etc.
+[05:03] We can use that expense to add.
+[05:06] We can also help by sending a mail to them via telegram.
+[05:11] This is the software.
+[05:13] This is patient registration.
+[05:20] We can see the patient's name and address.
+[05:27] We can edit the details.
+[05:34] No, we have already put it in the database.
+[05:36] If we need to know what is wrong, we can check it.
+[05:40] So, this is not a GSH calculator.
+[05:42] Is this a calculator?
+[05:44] Yes, it is.
+[05:46] If we get this wrong, then we can't calculate it.
+[05:52] So, these are the particular patients?
+[05:54] Yes, these patients.
+[05:55] Which patients are these?
+[05:57] These are the ones we have selected.
+[05:59] So, we will select these and then?
+[06:01] Yes.
+[06:02] The EDD is the date of delivery of the patient.
+[06:11] Based on the last month period date, it depends on the patient's age.
+[06:16] So, 9 months and 9 days?
+[06:18] Yes.
+[06:19] You have already shown the PCP and EDD.
+[06:21] Now, you have to go to the doctor.
+[06:25] This is the doctor registration.
+[06:27] We have a business in the street.
+[06:29] If you send a patient to us, we will be able to take care of it.
+[06:35] We have the same system.
+[06:37] If you are a new doctor, we have to take your full responsibility.
+[06:46] If you were sending a patient on pregnancy, we need your address and registration number.
+[06:56] We have a shop number, the name of the clinic, the mail id, the area, pin code, registration details.
+[07:04] This is the PDF setting.
+[07:06] Now what we do is, we have a software.
+[07:10] When we get the report, we see the patient's pregnancy.
+[07:24] This is a print image.
+[07:31] Now, we don't have any break-in scene.
+[07:35] Now, what we do is, we convert it into a PDF.
+[07:38] Now, this is the size of the frame.
+[07:40] Now, where are the total images?
+[07:42] He knows this.
+[07:43] There are 12 images.
+[07:46] There are twelve images.
+[07:48] So, it is 3 by 4.
+[07:50] So, we have 12 images and then we stretch them.
+[07:53] Stretch means, the entire F4 size of printer is in the printer.
+[07:59] So, we can generate PDFs here.
+[08:05] We can print the PDFs and then we can send them to PDFs.
+[08:11] We can also print images, view reports, print, patient history, etc.
+[08:20] We can send the 12 images on pdf but we can also send the DICOM on the PC.
+[08:28] You can see the Dicom here.
+[08:30] It copies the images and we can send it to the PC
+[08:35] We can also use WhatsApp to send ZIP images.
+[08:38] Show all columns, etc.
+[08:42] How do you go to WhatsApp?
+[08:44] After clicking on WhatsApp, we will get a message that this patient is a doctor-referred doctor.
+[08:54] This is a different message.
+[08:58] After clicking, we can send the report to the patient, the patient will be sent a report, images, and receipts.
+[09:07] and if we want to send it to the doctor, we just have to select patient and doctor
+[09:14] and send it here.
+[09:15] Now this patient has been sent.
+[09:17] So, we send it through WhatsApp?
+[09:18] Yes, we go to WhatsApp continuously.
+[09:21] So, does WhatsApp automatically open a new tab?
+[09:24] No, no, it is not necessary.
+[09:26] In this process, a new page and a new Tab opens.
+[09:28] So, the new tab opens the number directly and goes?
+[09:31] Yes.
+[09:32] Okay, so we have done it like this.
+[09:35] This is how it works.
+[09:37] This is also used by doctors and patients.
+[09:41] We have done it.
+[09:43] If you click on one click, it will stop.
+[09:46] No, it is not one click.
+[09:48] I just wanted to explain it to you.
+[09:50] No, no.
+[09:51] If you do this, it won't open.
+[09:54] It will automatically stop.
+[09:56] Yes, it automatically stops.
+[09:58] And when radiologists make a report,
+[10:02] it will not stop.
+[10:04] I will automatically go to the dentist and apply this.
+[10:06] Now we will do this.
+[10:08] If you click here,
+[10:10] it opens like this.
+[10:14] It opens like
+[10:16] this.
+[10:20] We have done everything automatically.
+[10:22] Let me show you.
+[10:24] Tomorrow,
+[10:26] we will invest.
+[10:28] Let me see the loss.
+[10:30] I will call you on the 44th of January.
+[10:35] Nifty?
+[10:43] I will get it back.
+[10:46] Did you make any profit?
+[10:53] No, I made profit.
+[10:56] What else do you want to ask?
+[11:02] I have got the PDF.
+[11:05] I have a lot of reports.
+[11:09] I have all the reports.
+[11:12] I have the name of the person who went to the office.
+[11:15] I have these reports.
+[11:17] If I click on the routine and click on create report, I get the reports here.
+[11:23] How much is the basic cost?
+[11:32] It is 7 rupees per report.
+[11:35] How much do you charge per month?
+[11:43] 40 for a day
+[11:46] patient
+[11:48] 40 for the day
+[11:50] 400
+[11:51] 1200
+[11:52] 1200
+[11:53] for a month
+[11:54] not for a week
+[11:55] 12000
+[11:56] 12000 for a year
+[11:57] 40 times 20
+[12:00] 750
+[12:02] 7 rupees per report
+[12:04] 18000
+[12:05] 2500
+[12:06] 2500
+[12:08] 12000
+[12:09] 12000
+[12:10] 12000
+[12:11] This is how it is.
+[12:13] Listen.
+[12:14] This is the way it is
+[12:16] This is what it is
+[12:18] And what I do now is
+[12:20] This is a male patient
+[12:22] It is a word report
+[12:24] They calculate and do this
+[12:28] Otherwise the software gets stopped
+[12:30] They don't pay
+[12:32] They hold it
+[12:34] No, they don't hold it directly
+[12:36] Here a notification comes
+[12:38] So, this is a reminder.
+[12:40] So, you have an auto pay set?
+[12:42] How do you pay?
+[12:44] We add the payments.
+[12:46] We don't add the payment but we pay them.
+[12:48] What is that?
+[12:50] They get the link.
+[12:52] We send the bank a link.
+[12:54] They get a mail and they get patient.
+[12:56] So, they get a reminder from the bank.
+[12:58] Yes.
+[13:00] So, it goes on for 15-20 days.
+[13:02] Yes.
+[13:04] But, it is not enough that
+[13:06] We have to make sure that we don't talk about it in the ad.
+[13:09] Now this patient is here, he understands.
+[13:12] Now he has to go to the ad, he has a report,
+[13:15] abdomen pelvis, he is a female,
+[13:17] his eyes are male and create report.
+[13:20] If it is created like this, the ad will be created with the report.
+[13:24] Sir, you said that you gave the report,
+[13:26] software, med assist, what is the difference between these two?
+[13:30] Those who have used it, those who haven't used it.
+[13:33] Yes, I have used it before but now it is 4-5 years old.
+[13:37] Now we are looking at front facing, now we are going to look at back facing,
+[13:41] the measurement of liver, kidney etc.
+[13:43] This is the one.
+[13:45] This is now like this.
+[13:47] This is normal in your body.
+[13:50] If you have done sonography, then we will take measurement.
+[13:55] Now if there is kidney, then you can take this measurement.
+[13:58] In the report, we take this and measure it.
+[14:04] If we measure it, it is 8.5.
+[14:07] Liver is 5.5, it automatically generates.
+[14:14] And how does it look?
+[14:17] Does it look like a bird?
+[14:25] Yes, it looks like a Bird.
+[14:28] Now we will see the size of the liver.
+[14:34] This is the liver, we will measure the cursor.
+[14:39] When the cursor is held, the measurement is given.
+[14:45] This is a machine.
+[14:48] This is how the measurement was given.
+[14:51] This patient went to the hospital and made a report.
+[14:56] So, what happened after making the report?
+[14:58] The minimum that is there, the images that are there,
+[15:03] now this is all made by us.
+[15:05] What has already been done is,
+[15:06] This is the software that you use?
+[15:08] No, I use software.
+[15:09] Okay, you use the sonography software.
+[15:11] Yes.
+[15:11] That is what we want to see and what we need to do.
+[15:13] So, now what happened is, this is the spline.
+[15:15] Yes.
+[15:16] 10.10 mm.
+[15:17] This is not typed immediately.
+[15:19] These machines are not typed.
+[15:20] The images that we got here,
+[15:22] the size that we took while doing the sonograph,
+[15:24] that size has been added here.
+[15:25] Then we have the mild spleen or megalis.
+[15:29] This is the spleen.
+[15:31] The spleen has a lot of spleen, right?
+[15:34] Then mild and then mild.
+[15:36] Then we add this to the diet.
+[15:38] Changes of the diet, college, etc.
+[15:40] So you add this.
+[15:42] Yes, we add all these.
+[15:43] There are only small measurements.
+[15:46] The right kidney is now 22.4 mm.
+[15:50] Measurement is 22.1 mm.
+[15:52] This is the value of the postage.
+[15:54] This value is also used in software.
+[15:57] This is also there.
+[15:59] This main one, gold blade, all of these are served there.
+[16:03] No UV proofing fluid.
+[16:05] That's all.
+[16:07] This is how it is generated automatically.
+[16:09] What else?
+[16:11] What else is there?
+[16:13] This detector is there.
+[16:15] This is not opened.
+[16:17] Finding, dismissing, and then update, delete, open etc.
+[16:21] This is organ prediction.
+[16:23] Prescription is good. I have given you the prescription.
+[16:27] What is organ predictor? Have you not used it?
+[16:31] Yes, I have used it.
+[16:33] It is like, if there is X-ray or something, then you can predict which organ is there.
+[16:38] If there are images or chest, then we can predict it.
+[16:45] Yes, we can do that.
+[16:47] If there is a chest or ribs, we will do that too.
+[16:51] AI is an organization, sir.
+[16:53] So, we organize it and then we can copy and find it and send it.
+[16:57] Copy and finding.
+[16:58] What we can also do is, if we are a little late in the report,
+[17:02] we can put the report and then copy the findings and put it in the reports.
+[17:08] Because we have never used it.
+[17:10] I have seen many of them but I don't know about this one.
+[17:15] I know about the main one but I have never used this one before.
+[17:18] You mostly work on entry.
+[17:20] No, I am a technician. I don' t have a reception here.
+[17:23] I am the technician of this city.
+[17:26] I see. So you work on the head-rests.
+[17:29] Yes, I work on head- rests.
+[17:31] If there is a patient who comes to the hospital for entry and if there is another report, they also open the report.
+[17:38] We can edit the patient's name and spelling.
+[17:44] We can click edit and edit everything.
+[17:49] Can we open the settings?
+[17:54] Yes, the settings that you have seen in the diagram.
+[17:57] Diacom server settings, diacom printer, testing.
+[18:00] We can see that in the manual.
+[18:02] I will show you the manual, how the patient is sent.
+[18:07] Is it on screen now?
+[18:10] I don't know.

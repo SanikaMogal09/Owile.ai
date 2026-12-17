@@ -1,0 +1,5 @@
+# Reuse the existing CPU inference stack without the worker's runtime secrets.
+FROM owlie-worker:latest
+ENV HF_HUB_OFFLINE=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+COPY app/workers/live.py app/workers/live.py
+CMD ["python","-u","-m","app.workers.live"]
